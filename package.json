@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "seeder": "node backend/utils/seeders"
   },
@@ -16,7 +16,7 @@
     "@stripe/stripe-js": "^1.16.0",
     "axios": "^0.21.1",
     "bcryptjs": "^2.4.3",
-    "cloudinary": "^1.26.2",
+    "cloudinary": "^2.7.0",
     "easyinvoice": "^1.0.144",
     "moment": "^2.29.1",
     "moment-range": "^4.0.2",
