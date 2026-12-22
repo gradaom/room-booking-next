@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "seeder": "node backend/utils/seeders"
   },
@@ -27,7 +27,7 @@
     "next-auth": "^3.27.1",
     "next-connect": "^0.10.1",
     "next-redux-wrapper": "^7.0.2",
-    "nodemailer": "^6.6.2",
+    "nodemailer": "^10.1.4",
     "raw-body": "^2.4.1",
     "react": "17.0.2",
     "react-datepicker": "^4.1.1",
